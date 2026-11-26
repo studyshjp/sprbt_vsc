@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+    body {
+                /* margin: 0;
+                color: #26352e;
+                */
+                font-family: Arial, sans-serif;
+                background: #f7f3e8;
+                padding: 24px;
+            }
+            
+ .contain {
+display:flex;
+justify-content: space-evenly;
+align-items: center;
+gap: 5px;
+margin-bottom: 24px;
+flex-direction: column;
+/*
+*/
+}
+
+
+
+            
+.quiz_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);    
+    gap: 12px;
+    grid-auto-rows: 130px;         
+}
+            
+
+.adventure {
+padding : 12px 18px;
+background: #fff2bf;
+border: 2px solid #d49b24;
+border-radius: 999px; 
+font-weight: bold; 
+}
+
+
+.quiz{
+min-height: 110px;
+border: 3px solid #9fe7a9;
+border-radius: 16px;
+background: #8cebf1;
+font-size: 20px;
+font-weight: bold;
+cursor: pointer;
+
+}
+
+
+
+
+
+.treasure {
+width: 200px;
+height: 150px;
+background-color: gold;
+border: 5px solid lightgreen;
+border-radius: 18px;
+text-align: center;
+line-height: 150px;
+font-size: 22px;
+}
+
+
+.treasure2 {
+width: 240px;
+height: 150px;
+background-color: #91daf7;
+border: 5px solid #f6c445;
+border-radius: 24px;
+text-align: center;
+line-height: 150px;
+font-size: 22px;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+    <div class="contain">
+    <br>
+        <h1>🎁Quiz Adventure🎁</h1>
+        <div class="adventure">🎲0%🎲</div>
+    <div class="treasure">Quiz🎁</div>
+    <br>
+    <div class="treasure2">Quiz🎁</div>
+    <br>
+    <div class="treasure2">Quiz🎁</div>
+    </div>
+
+    <main class="quiz_grid">
+        <button class="quiz" data-index="0">treasure🎁</button>
+        <button class="quiz" data-index="1">treasure🎁</button>
+        <button class="quiz" data-index="2">treasure🎁</button>
+        <button class="quiz" data-index="3">treasure🎁</button>
+        <button class="quiz" data-index="4">treasure🎁</button>
+        <button class="quiz" data-index="5">treasure🎁</button>
+    </main>
+
+    
+
+
+</body>
+</html>
