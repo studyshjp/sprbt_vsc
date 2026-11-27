@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
+    
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Document</title>
+        <link rel="stylesheet" href="css_web_align.css">
         <style>
     body {
                 /* margin: 0;
@@ -20,8 +22,8 @@ justify-content: space-evenly;
 align-items: center;
 gap: 5px;
 margin-bottom: 24px;
-flex-direction: column;
 /*
+flex-direction: column;
 */
 }
 
@@ -39,13 +41,13 @@ flex-direction: column;
 .adventure {
 padding : 12px 18px;
 background: #fff2bf;
-border: 2px solid #d49b24;
+border: 2px solid #ebc980;
 border-radius: 999px; 
 font-weight: bold; 
 }
 
 
-.quiz{
+.guiz{
 min-height: 110px;
 border: 3px solid #9fe7a9;
 border-radius: 16px;
@@ -56,7 +58,38 @@ cursor: pointer;
 
 }
 
+.guiz_spc { 
+grid-column: span 2; 
+background: #ffffff; 
+border-color: #bff5f2; 
+}
 
+
+.guiz_open {
+    background: #f8f5e6;
+    border-color: #9fcef5;
+    transform: scale(1.02);
+}
+
+     .guiz1 {
+              min-width: 0;
+              border: 3px solid #8de2d0;
+              border-radius: 16px;
+              background: #82ecab;
+              font-size: 20px;
+              font-weight: bold;
+              cursor: pointer;
+       }
+
+    .guiz2 {
+              min-width: 0;
+              border: 3px solid #95f78d;
+              border-radius: 16px;
+              background: #edf1c6;
+              font-size: 20px;
+              font-weight: bold;
+              cursor: pointer;
+       }
 
 
 
@@ -83,9 +116,13 @@ line-height: 150px;
 font-size: 22px;
 font-weight: bold;
 }
+
+
 </style>
 </head>
 <body>
+
+
     <div class="contain">
     <br>
         <h1>🎁Quiz Adventure🎁</h1>
@@ -97,16 +134,98 @@ font-weight: bold;
     <div class="treasure2">Quiz🎁</div>
     </div>
 
+
+
+<!--
+
+<script>
+    
+    let say = notify;
+    say(5);
+
+function notify(i) {
+    let msg = '${i}th';
+    // msg = i + msg
+    alert(msg)
+    
+}
+    notify (5);
+
+</script>
+
+    alert(msg)
+    
+    let say = notify;
+    say(5);
+
+        <script>
+            function notify(index) {
+                alert('${index}th')
+            }
+            notify(5);
+
+        </script>
+    -->
+    <!--
+    <script>
+    quiz_grids.forEach()
+    let guiz_spc_find=
+    document.querySelector("guiz_spc");
+    guiz_spc_find.addEventListener("click", say);
+    <button class="guiz_spc" onclick="say(0)">
+    </button>
+    guiz_spc_find.textContent=
+    "guiz_spc_find"
+    guiz_sp_find.addEventListener 
+    </script>
+     -->
+
     <main class="quiz_grid">
-        <button class="quiz" data-index="0">treasure🎁</button>
-        <button class="quiz" data-index="1">treasure🎁</button>
-        <button class="quiz" data-index="2">treasure🎁</button>
-        <button class="quiz" data-index="3">treasure🎁</button>
-        <button class="quiz" data-index="4">treasure🎁</button>
-        <button class="quiz" data-index="5">treasure🎁</button>
+
+        <button onclick="notify(0)" class="guiz_spc" data-index="0">treasure🎁</button>
+        <button onclick="notify(1)"class="guiz_open" data-index="1">treasure🎁</button>
+        <button onclick="alert('congratulation')" class="guiz1" data-index="2">treasure🎁</button>
+        <button onclick="alert('congratulation')" class="guiz2" data-index="3">treasure🎁</button>
+        <button onclick="notify(2)" class="guiz" data-index="4">treasure🎁</button>
+        <button onclick="notify(3)" class="guiz" data-index="5">treasure🎁</button>
+        <button class="guiz" data-index="5">treasure🎁</button>
+        <button class="guiz" data-index="5">treasure🎁</button>
+<!--<button onclick="function() alert('congratulation')" class="guiz2" data-index="3">treasure🎁</button> -->
     </main>
 
-    
+    <section class="question">
+        <h2>오늘의 퀴즈</h2>
+        <p id="questiontext">시작</p>
+        <div id="select">select</div>
+        <p id="result">result</p>
+
+        </section>
+
+<script>
+function notify(i) {
+    let msg = '${i}th';
+    // msg = i + msg
+    alert(msg)
+}
+let say = notify;
+say(5);
+// notify (5);
+
+</script>
+<!--
+<script>
+    function notify(i){
+        let msg = '${i}th';
+        alert(msg)
+    }
+    let say = notify;
+    say(5);
+    // notify (5);
+
+    </script>
+
+    -->
+        <script src="js_web.js"></script>
 
 
 </body>
